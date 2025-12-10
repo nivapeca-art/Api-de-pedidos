@@ -1,0 +1,61 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Leche",
+            "precio": 3500
+        },
+        {
+            "id": 2,
+            "nombre": "Pan",
+            "precio": 1200
+        }
+    ],
+    "pedidos": [
+        {
+            "id": 4,
+            "productos": [
+                {
+                    "id": 2,
+                    "nombre": "Pan",
+                    "precio": 1200
+                },
+                {
+                    "id": 2,
+                    "nombre": "Pan",
+                    "precio": 1200
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "productos": [
+                {
+                    "id": 1,
+                    "nombre": "Leche",
+                    "precio": 3500
+                },
+                {
+                    "id": 2,
+                    "nombre": "Pan",
+                    "precio": 1200
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "productos": [
+                {
+                    "id": 1,
+                    "nombre": "Leche",
+                    "precio": 3500
+                },
+                {
+                    "id": 2,
+                    "nombre": "Pan",
+                    "precio": 1200
+                }
+            ]
+        }
+    ]
+}
